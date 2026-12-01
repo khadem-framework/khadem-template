@@ -14,46 +14,46 @@ class AppConfig {
 
   /// Default configuration
   static Map<String, Map<String, dynamic>> get configs => {
-        /// Application configuration
-        'app': {
-          'url': env.getOrDefault('APP_URL', 'http://localhost:9000'),
-          'env': env.getOrDefault('APP_ENV', 'production'),
-          'locale': env.getOrDefault('APP_LOCALE', 'en'),
-          'name': env.getOrDefault('APP_NAME', 'Khadem App'),
-          // Prefer APP_PORT (matches generated .env.example), fallback to HTTP_PORT.
-          'http_port': env.getInt(
-            'APP_PORT',
-            defaultValue: env.getInt('HTTP_PORT', defaultValue: 9000),
-          ),
-          'socket_port': env.getInt('SOCKET_PORT', defaultValue: 8080),
-        },
+    /// Application configuration
+    'app': {
+      'url': env.getOrDefault('APP_URL', 'http://localhost:9000'),
+      'env': env.getOrDefault('APP_ENV', 'production'),
+      'locale': env.getOrDefault('APP_LOCALE', 'en'),
+      'name': env.getOrDefault('APP_NAME', 'Khadem App'),
+      // Prefer APP_PORT (matches generated .env.example), fallback to HTTP_PORT.
+      'http_port': env.getInt(
+        'APP_PORT',
+        defaultValue: env.getInt('HTTP_PORT', defaultValue: 9000),
+      ),
+      'socket_port': env.getInt('SOCKET_PORT', defaultValue: 8080),
+    },
 
-        /// Database configuration
-        /// See: lib/config/database.dart
-        'database': DatabaseConfig.config,
+    /// Database configuration
+    /// See: lib/config/database.dart
+    'database': DatabaseConfig.config,
 
-        /// Cache configuration
-        /// See: lib/config/cache.dart
-        'cache': CacheConfig.config,
+    /// Cache configuration
+    /// See: lib/config/cache.dart
+    'cache': CacheConfig.config,
 
-        /// Queue configuration
-        /// See: lib/config/queue.dart
-        'queue': QueueConfig.config,
+    /// Queue configuration
+    /// See: lib/config/queue.dart
+    'queue': QueueConfig.config,
 
-        /// Auth configuration
-        /// See: lib/config/auth.dart
-        'auth': AuthConfig.config,
+    /// Auth configuration
+    /// See: lib/config/auth.dart
+    'auth': AuthConfig.config,
 
-        /// Storage configuration
-        /// See: lib/config/storage.dart
-        'storage': StorageConfig.config,
+    /// Storage configuration
+    /// See: lib/config/storage.dart
+    'storage': StorageConfig.config,
 
-        /// Scheduler configuration
-        /// See: lib/config/scheduler.dart
-        'scheduler': SchedulerConfig.config,
+    /// Scheduler configuration
+    /// See: lib/config/scheduler.dart
+    'scheduler': SchedulerConfig.config,
 
-        /// Mail configuration
-        /// See: lib/config/mail.dart
-        'mail': MailConfig.config,
-      };
+    /// Mail configuration
+    /// See: lib/config/mail.dart
+    'mail': MailConfig.config,
+  };
 }

@@ -1,11 +1,7 @@
 import 'package:khadem/database/orm.dart';
 
 class User extends KhademModel<User> with Timestamps {
-  User({
-    String? name,
-    String? email,
-    String? password,
-  }) {
+  User({String? name, String? email, String? password}) {
     if (name != null) this.name = name;
     if (email != null) this.email = email;
     if (password != null) this.password = password;
@@ -28,12 +24,12 @@ class User extends KhademModel<User> with Timestamps {
 
   @override
   Map<String, RelationDefinition> get definedRelations => {
-        // 'posts': hasMany<Post>(
-        //   foreignKey: 'user_id',
-        //   relatedTable: 'posts',
-        //   factory: () => Post(),
-        // )
-      };
+    // 'posts': hasMany<Post>(
+    //   foreignKey: 'user_id',
+    //   relatedTable: 'posts',
+    //   factory: () => Post(),
+    // )
+  };
 
   @override
   User newFactory(Map<String, dynamic> data) {

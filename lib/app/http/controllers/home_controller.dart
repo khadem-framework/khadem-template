@@ -15,8 +15,10 @@ class HomeController {
 
   static Future<void> stream(Request req, Response res) async {
     await res.stream<String>(
-      Stream.periodic(const Duration(milliseconds: 500), (i) => "Line $i\n")
-          .take(10),
+      Stream.periodic(
+        const Duration(milliseconds: 500),
+        (i) => "Line $i\n",
+      ).take(10),
     );
   }
 }
