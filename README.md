@@ -1,16 +1,16 @@
 ﻿# Khadem Template
 
-**Kickstart your next Dart web application with the Khadem Framework 2.0.0**
+**Kickstart your next Dart web application with the Khadem Framework 2.1.0**
 
 A production-ready template for building scalable, maintainable server-side applications in Dart. Provides a solid foundation with MVC architecture, configured tooling, and essential boilerplate code.
 
-> **Note**: This template is for Khadem 2.0.0. See the [documentation](https://khadem-framework.github.io/khadem-docs/) for more info.
+> **Note**: This template targets Khadem `^2.1.0`. See the [documentation](https://khadem-framework.github.io/khadem-docs/) for more info.
 
 ## 🚀 Getting Started
 
 ### Prerequisites
 
-- [Dart SDK](https://dart.dev/get-dart) (version 3.0.0 or higher)
+- [Dart SDK](https://dart.dev/get-dart) (version `3.8.0` or higher)
 
 ### Installation
 

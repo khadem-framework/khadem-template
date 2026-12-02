@@ -1,5 +1,29 @@
+# Dart & Build artifacts
 .dart_tool/
+.packages
 build/
+coverage/
 pubspec.lock
+
+# Environment & Secrets (NEVER commit .env)
 .env
+.env.*
+!.env.example
+
+# IDE & OS files
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Runtime storage (preserve directory structure with .gitkeep)
 storage/logs/*
+!storage/logs/.gitkeep
+storage/cache/*
+!storage/cache/.gitkeep
+storage/database/*
+!storage/database/.gitkeep
+*.log
+*.sqlite
+*.sqlite3
+*.db

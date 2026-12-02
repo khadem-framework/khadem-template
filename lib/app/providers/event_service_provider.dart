@@ -5,9 +5,7 @@ import '../listeners/user_events_handler.dart';
 
 class AppEventServiceProvider extends EventServiceProvider {
   @override
-  List<Type> get subscribe => [
-        UserEventsHandler,
-      ];
+  List<Type> get subscribe => [UserEventsHandler];
 
   @override
   void register(ContainerInterface container) {

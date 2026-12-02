@@ -25,36 +25,36 @@ class Kernel {
 
   /// Core service providers (framework essentials)
   static List<ServiceProvider> get coreProviders => [
-        CoreServiceProvider(),
-        CacheServiceProvider(),
-        QueueServiceProvider(),
-        DatabaseServiceProvider(),
-        // uncomment the following lines to enable these providers
-        // AuthServiceProvider(),
-        // MailServiceProvider(),
-      ];
+    CoreServiceProvider(),
+    CacheServiceProvider(),
+    QueueServiceProvider(),
+    DatabaseServiceProvider(),
+    // uncomment the following lines to enable these providers
+    // AuthServiceProvider(),
+    // MailServiceProvider(),
+  ];
 
   /// Application service providers (user-managed)
   static List<ServiceProvider> get applicationProviders => [
-        AppServiceProvider(),
-        AppEventServiceProvider(),
-        SchedulerServiceProvider(),
-        ObserverServiceProvider(),
-      ];
+    AppServiceProvider(),
+    AppEventServiceProvider(),
+    SchedulerServiceProvider(),
+    ObserverServiceProvider(),
+  ];
 
   /// All service providers combined
   static List<ServiceProvider> get allProviders => [
-        ...coreProviders,
-        ...applicationProviders,
-      ];
+    ...coreProviders,
+    ...applicationProviders,
+  ];
 
   /// Global HTTP middlewares
   static List<Middleware> get middleware => [
-        DynamicAppUrlMiddleware(),
-        CorsMiddleware(),
-        LoggingMiddleware(),
-        SetLocaleMiddleware(),
-      ];
+    DynamicAppUrlMiddleware(),
+    CorsMiddleware(),
+    LoggingMiddleware(),
+    SetLocaleMiddleware(),
+  ];
 
   /// Static Dart configuration maps
   static Map<String, Map<String, dynamic>> get configs => AppConfig.configs;
@@ -73,13 +73,13 @@ class Kernel {
     // 🔌 Register the config registry (static Dart maps)
     Khadem.loadConfigs(configs);
 
-    // Boot all services
-    await Khadem.boot();
-
     // 📦 Register the DB migrations
     Khadem.migrator.registerAll(migrations);
 
     // 📦 Register the DB seeders
     Khadem.seeder.registerAll(seeders);
+
+    // Boot all services
+    await Khadem.boot();
   }
 }

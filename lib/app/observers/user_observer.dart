@@ -3,12 +3,12 @@ import 'package:khadem/database/orm.dart';
 
 class UserObserver extends ModelObserver<User> {
   @override
-  void creating(User user) {
-    print('A new user is being created: ${user.email}');
+  void creating(User model) {
+    print('A new user is being created: ${model.email}');
   }
 
   @override
-  void saving(User user) {
-    print('A user is being saved: ${user.email}');
+  void saving(User model) {
+    print('A user is being saved: ${model.email}');
   }
 }
